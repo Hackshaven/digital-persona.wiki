@@ -4,7 +4,7 @@ This wiki explores the design, representation, and ethical considerations of dig
 
 For a project overview and guiding principles, please see the [Introduction](https://github.com/Hackshaven/digital-persona/wiki/Introduction) and [Mission Statement](https://github.com/Hackshaven/digital-persona/wiki/Mission).
 
-## 📚 Related Research
+## Related Research
 
 ### Ethics
 - [Personal Digital Clones: Ethical, Legal, and Philosophical Implications](https://github.com/Hackshaven/digital-persona/wiki/Personal-Digital-Clones:-Ethical,-Legal,-and-Philosophical-Implications)

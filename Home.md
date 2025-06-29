@@ -15,6 +15,10 @@ For a project overview and guiding principles, please see the [Introduction](htt
 ### JSON Schemas
 - [Representing Personal Data and Personality Traits: Existing JSON Semantic Standards](https://github.com/Hackshaven/digital-persona/wiki/Representing-Personal-Data-and-Personality-Traits:-Existing-JSON-Semantic-Standards)
 
+### Security
+
+- [Implementing Guardrails for a User-Aligned LLM Clone (Digital Persona)](https://github.com/Hackshaven/digital-persona/wiki/Implementing-Guardrails-for-a-User%E2%80%90Aligned-LLM-Clone-(Digital-Persona))
+
 ###  UI/UX
 - [Designing User Interfaces for Digital Clones: Research & Best Practices](https://github.com/Hackshaven/digital-persona/wiki/Designing-User-Interfaces-for-Digital-Clones:-Research-&-Best-Practices)
 

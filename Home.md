@@ -15,6 +15,9 @@ For a project overview and guiding principles, please see the [Introduction](htt
 ### JSON Schemas
 - [Representing Personal Data and Personality Traits: Existing JSON Semantic Standards](https://github.com/Hackshaven/digital-persona/wiki/Representing-Personal-Data-and-Personality-Traits:-Existing-JSON-Semantic-Standards)
 
+### Data Ingestion
+ - [Personal Data Ingestion Strategies for a Digital Persona](https://github.com/Hackshaven/digital-persona/wiki/Personal-Data-Ingestion-Strategies-for-a-Digital-Persona)
+
 ### Storage and Retrieval
  - [Memory Architecture in Digital Clones, Generative Agents, and Personal AIs](https://github.com/Hackshaven/digital-persona/wiki/Memory-Architecture-in-Digital-Clones,-Generative-Agents,-and-Personal-AIs.md)
 

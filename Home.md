@@ -6,7 +6,10 @@ For a project overview and guiding principles, please see the [Introduction](htt
 
 ## Related Research
 
-### Ethics
+### Consciousness
+- [Toward a Conscious Digital Persona: Theories and Implementation](https://github.com/Hackshaven/digital-persona/wiki/Toward-a-Conscious-Digital-Persona:-Theories-and-Implementation)
+
+### Ethics]
 - [Personal Digital Clones: Ethical, Legal, and Philosophical Implications](https://github.com/Hackshaven/digital-persona/wiki/Personal-Digital-Clones:-Ethical,-Legal,-and-Philosophical-Implications)
 
 ### Personality Assessments
